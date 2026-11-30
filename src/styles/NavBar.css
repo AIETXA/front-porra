@@ -113,3 +113,24 @@
   padding: 4px;
 }
 
+.btn-demo {
+    background-color: rgb(227, 204, 57);
+    color: #222;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.btn-demo:hover {
+    background-color: rgb(205, 182, 40);
+}
+
+.btn-demo:focus-visible {
+    outline: 2px solid #222;
+    outline-offset: 3px;
+}

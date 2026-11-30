@@ -6,7 +6,7 @@ function UserHome() {
     const navigate = useNavigate();
     const [loading, setLoading ] = useState(true)
     const [existePorra, setExistePorra] = useState(false)
-    const[miPorra, setMiPorra] = useState(null)
+    const [miPorra, setMiPorra] = useState(null)
 
     useEffect(() => {
         const token = localStorage.getItem('authToken');

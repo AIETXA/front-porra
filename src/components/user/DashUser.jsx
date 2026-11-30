@@ -24,12 +24,12 @@ function DashboardUser() {
 
    
     async function cargarDatos() {
-      // 🚀 INTERCEPTOR MODO DEMO: Si entran como invitado, inyectamos los datos corregidos aquí
+    
       if (token === 'invitado_demo_porra') {
         console.log('Modo Demo Activo: Cargando datos simulados para el CV.');
         const porrasExtras = JSON.parse(localStorage.getItem('porras_creadas_demo')) || [];
   
-  // 2. La porra inicial fija que siempre se muestra por defecto
+  
         const porraInicial = {
           id: 1,
           nombre: "Mi Porra del Tour 💛",
@@ -52,17 +52,17 @@ function DashboardUser() {
             id: 1, 
             nombre: "Etapa 1: Florencia > Rímini", 
             tipo: "Media Montaña",
-            fecha: "2026-07-04T12:00:00.000Z" // ✅ Fecha ISO válida para evitar el Invalid Date
+            fecha: "2026-07-04T12:00:00.000Z" 
           },
           { 
             id: 2, 
             nombre: "Etapa 2: Cesenatico > Bolonia", 
             tipo: "Media Montaña",
-            fecha: "2026-07-05T12:00:00.000Z" // ✅ Fecha ISO válida para evitar el Invalid Date
+            fecha: "2026-07-05T12:00:00.000Z" 
           }
         ]);
         setLoading(false);
-        return; // Frenamos la función aquí para que no intente pegarle al backend real
+        return; 
       }  
 
       try {

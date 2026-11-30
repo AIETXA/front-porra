@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import BotonDemo from './BotonDemo';
 import '../styles/NavBar.css';
 
 
@@ -30,6 +31,7 @@ function NavBar() {
         <div className="nb_derecha">
             <Link to="/registro" className="btn-registro">Registrarme</Link>
             <Link to="/admin/login" className="btn-inicio">Iniciar sesión</Link>
+            <BotonDemo />
 
         </div>
     </nav>
